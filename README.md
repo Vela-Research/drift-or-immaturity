@@ -1,6 +1,6 @@
 # Drift or Immaturity? Code
 
-Code for the paper *Drift or Immaturity? Correcting for Maturity Matters, Learning a Young Cohort's Own Timing Rarely Helps*. Every table and figure of the paper comes from the experiments in this repository.
+Code for the paper *Drift or Immaturity? Correcting for Maturity Matters; Learning a Young Cohort's Own Speed Rarely Helps*. Every table and figure of the paper comes from the experiments in this repository.
 
 ## This is the code as run
 
