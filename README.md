@@ -2,6 +2,19 @@
 
 Code for the paper *Drift or Immaturity? Correcting for Maturity Matters; Learning a Young Cohort's Own Speed Rarely Helps*. Every table and figure of the paper comes from the experiments in this repository.
 
+- **Paper:** https://arxiv.org/abs/2611.34991
+
+If you use this code, please cite:
+
+```bibtex
+@article{yin2026drift,
+  title={Drift or Immaturity? Correcting for Maturity Matters; Learning a Young Cohort's Own Speed Rarely Helps},
+  author={Yin, Aaron Ontoyin and Amoaba, Kelvin and Salifu, Zakari and Ihlamur, Yigit and Alican, Fuat and Griffin, Ben},
+  journal={arXiv preprint arXiv:2611.34991},
+  year={2026}
+}
+```
+
 ## This is the code as run
 
 - Each folder `experiments/NNNN-name/` is one experiment, with the ID it had in the development repository. Gaps in the numbering (for example 0001–0002, 0007–0009, 0023–0028 and 0042–0065) are experiments that are not part of the paper. 0023–0028 are the startup analyses of earlier drafts; they were removed from this release.
